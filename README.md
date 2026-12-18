@@ -10,15 +10,15 @@ A responsive, frontend-only streetwear shopping experience built for the Quickee
 
 ## Screenshots
 
-> Add images to `docs/screenshots/` using the file names below, or change the paths.
+The following screenshots showcase all five screens of the SØLID® shopping experience.
 
-| Screen | Desktop | Mobile |
-|---|---|---|
-| 01 — Product listing | ![Listing desktop](docs/screenshots/01-listing-desktop.png) | ![Listing mobile](docs/screenshots/01-listing-mobile.png) |
-| 02 — Bag | ![Bag desktop](docs/screenshots/02-bag-desktop.png) | ![Bag mobile](docs/screenshots/02-bag-mobile.png) |
-| 03 — Coupons | ![Coupons desktop](docs/screenshots/03-coupons-desktop.png) | ![Coupons mobile](docs/screenshots/03-coupons-mobile.png) |
-| 04 — Checkout & payment | ![Checkout desktop](docs/screenshots/04-checkout-desktop.png) | ![Checkout mobile](docs/screenshots/04-checkout-mobile.png) |
-| 05 — Payment success | ![Success desktop](docs/screenshots/05-success-desktop.png) | ![Success mobile](docs/screenshots/05-success-mobile.png) |
+| Screen | Preview |
+|---|---|
+| 01 — Product listing | ![Product listing](public/images/1.png) |
+| 02 — Bag | ![Shopping bag](public/images/2.png) |
+| 03 — Coupons | ![Coupons](public/images/5.png) |
+| 04 — Checkout & payment | ![Checkout](public/images/3.png) |
+| 05 — Payment success | ![Payment success](public/images/4.png) |
 
 ## Stack
 
